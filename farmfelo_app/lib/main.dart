@@ -1,5 +1,6 @@
 import 'package:farmfelo/app/adaptive_shell.dart';
 import 'package:farmfelo/app/app_controller.dart';
+import 'package:farmfelo/core/services/github_update_service.dart';
 import 'package:farmfelo/core/theme/concept06_theme.dart';
 import 'package:farmfelo/features/onboarding/onboarding_and_lock_screens.dart';
 import 'package:flutter/material.dart';
@@ -42,6 +43,11 @@ class FarmFeloRootApp extends StatelessWidget {
               : controller.isLocked
                   ? PinLockScreen(controller: controller)
                   : FarmFeloAdaptiveShell(controller: controller),
+          builder: (context, child) => AutoUpdateGate(
+            repoName: 'FarmFelo',
+            currentVersion: '1.0.0',
+            child: child ?? const SizedBox.shrink(),
+          ),
         );
       },
     );
