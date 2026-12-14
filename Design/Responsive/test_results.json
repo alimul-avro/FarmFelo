@@ -1,0 +1,635 @@
+{
+  "results": [
+    {
+      "label": "360x640 (Android Compact Phone) [BN]",
+      "width": 360,
+      "height": 640,
+      "metrics": {
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-360x640-bn.png"
+    },
+    {
+      "label": "390x844 (Android Standard Phone) [BN]",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-390x844-bn.png"
+    },
+    {
+      "label": "430x932 (Android Large Phone) [BN]",
+      "width": 430,
+      "height": 932,
+      "metrics": {
+        "scrollWidth": 430,
+        "innerWidth": 430,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-430x932-bn.png"
+    },
+    {
+      "label": "600x960 (Android Small Tablet / Phablet) [BN]",
+      "width": 600,
+      "height": 960,
+      "metrics": {
+        "scrollWidth": 600,
+        "innerWidth": 600,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-600x960-bn.png"
+    },
+    {
+      "label": "800x1280 (Android 8-10in Tablet) [BN]",
+      "width": 800,
+      "height": 1280,
+      "metrics": {
+        "scrollWidth": 800,
+        "innerWidth": 800,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-800x1280-bn.png"
+    },
+    {
+      "label": "1024x768 (Compact Desktop / Tablet Landscape) [BN]",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "scrollWidth": 1024,
+        "innerWidth": 1024,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1024x768-bn.png"
+    },
+    {
+      "label": "1280x720 (HD Laptop / Windows) [BN]",
+      "width": 1280,
+      "height": 720,
+      "metrics": {
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1280x720-bn.png"
+    },
+    {
+      "label": "1366x768 (Standard Bangladesh Windows Laptop) [BN]",
+      "width": 1366,
+      "height": 768,
+      "metrics": {
+        "scrollWidth": 1366,
+        "innerWidth": 1366,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1366x768-bn.png"
+    },
+    {
+      "label": "1600x900 (Wide Desktop Monitor) [BN]",
+      "width": 1600,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1600,
+        "innerWidth": 1600,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1600x900-bn.png"
+    },
+    {
+      "label": "1920x1080 (Full HD Desktop Monitor) [BN]",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "scrollWidth": 1920,
+        "innerWidth": 1920,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1920x1080-bn.png"
+    },
+    {
+      "label": "Extra QA 360x640-en",
+      "width": 360,
+      "height": 640,
+      "metrics": {
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-360x640-en.png"
+    },
+    {
+      "label": "Extra QA 390x844-vet-dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-390x844-vet-dark.png"
+    },
+    {
+      "label": "Extra QA 1366x768-en-dark",
+      "width": 1366,
+      "height": 768,
+      "metrics": {
+        "scrollWidth": 1366,
+        "innerWidth": 1366,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Responsive\\bp-1366x768-en-dark.png"
+    },
+    {
+      "label": "Desktop/01-dashboard-bn-light.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Desktop\\01-dashboard-bn-light.png"
+    },
+    {
+      "label": "Desktop/02-dashboard-bn-dark.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Desktop\\02-dashboard-bn-dark.png"
+    },
+    {
+      "label": "Desktop/03-dashboard-en-light.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Desktop\\03-dashboard-en-light.png"
+    },
+    {
+      "label": "Desktop/04-dashboard-en-dark.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Desktop\\04-dashboard-en-dark.png"
+    },
+    {
+      "label": "Android/01-dashboard-bn-light-390x844.png",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\01-dashboard-bn-light-390x844.png"
+    },
+    {
+      "label": "Android/02-dashboard-bn-dark-390x844.png",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\02-dashboard-bn-dark-390x844.png"
+    },
+    {
+      "label": "Android/03-dashboard-en-light-390x844.png",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\03-dashboard-en-light-390x844.png"
+    },
+    {
+      "label": "Android/04-operations-worker-360x640.png",
+      "width": 360,
+      "height": 640,
+      "metrics": {
+        "scrollWidth": 360,
+        "innerWidth": 360,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\04-operations-worker-360x640.png"
+    },
+    {
+      "label": "Android/05-livestock-mobile-list-390x844.png",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\05-livestock-mobile-list-390x844.png"
+    },
+    {
+      "label": "Android/06-more-menu-390x844.png",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\06-more-menu-390x844.png"
+    },
+    {
+      "label": "Android/07-tablet-dashboard-800x1280.png",
+      "width": 800,
+      "height": 1280,
+      "metrics": {
+        "scrollWidth": 800,
+        "innerWidth": 800,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Android\\07-tablet-dashboard-800x1280.png"
+    },
+    {
+      "label": "Themes/01-design-system-light.png",
+      "width": 1440,
+      "height": 1080,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Themes\\01-design-system-light.png"
+    },
+    {
+      "label": "Themes/02-design-system-dark.png",
+      "width": 1440,
+      "height": 1080,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Themes\\02-design-system-dark.png"
+    },
+    {
+      "label": "Modules/01-onboarding-language.png",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowPx": 0,
+        "imgCount": 1,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\01-onboarding-language.png"
+    },
+    {
+      "label": "Modules/02-onboarding-purpose.png",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "scrollWidth": 1280,
+        "innerWidth": 1280,
+        "overflowPx": 0,
+        "imgCount": 0,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\02-onboarding-purpose.png"
+    },
+    {
+      "label": "Modules/03-farms-sheds.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\03-farms-sheds.png"
+    },
+    {
+      "label": "Modules/04-livestock-cow001-drawer.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\04-livestock-cow001-drawer.png"
+    },
+    {
+      "label": "Modules/05-poultry-broiler-drawer.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\05-poultry-broiler-drawer.png"
+    },
+    {
+      "label": "Modules/06-pets-milo-health-card.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\06-pets-milo-health-card.png"
+    },
+    {
+      "label": "Modules/07-vet-desk-soap-drawer.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\07-vet-desk-soap-drawer.png"
+    },
+    {
+      "label": "Modules/08-knowledge-library-offline.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\08-knowledge-library-offline.png"
+    },
+    {
+      "label": "Modules/09-daily-operations.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\09-daily-operations.png"
+    },
+    {
+      "label": "Modules/10-feed-inventory.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\10-feed-inventory.png"
+    },
+    {
+      "label": "Modules/11-sales-receipt-preview.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 4,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\11-sales-receipt-preview.png"
+    },
+    {
+      "label": "Modules/12-finance-accounting.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\12-finance-accounting.png"
+    },
+    {
+      "label": "Modules/13-employees-roles.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\13-employees-roles.png"
+    },
+    {
+      "label": "Modules/14-reports-pdf-preview.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 4,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\14-reports-pdf-preview.png"
+    },
+    {
+      "label": "Modules/15-backup-restore-preview.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 3,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\15-backup-restore-preview.png"
+    },
+    {
+      "label": "Modules/16-settings-concept06.png",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440,
+        "overflowPx": 0,
+        "imgCount": 4,
+        "brokenImgs": [],
+        "navVisible": true
+      },
+      "passed": true,
+      "file": "d:\\Projects\\FarmFelo\\Design\\Screenshots\\Modules\\16-settings-concept06.png"
+    }
+  ],
+  "js_exceptions": []
+}

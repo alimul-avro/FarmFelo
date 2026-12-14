@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FarmFelo — Competitive Visual Research Board</title>
+<style>
+@font-face { font-family: 'PlusJakartaSans'; src: url('file:///d:/Projects/FarmFelo/Branding/Fonts/PlusJakartaSans/PlusJakartaSans-Variable.ttf'); font-weight: 200 800; }
+@font-face { font-family: 'Inter'; src: url('file:///d:/Projects/FarmFelo/Branding/Fonts/Inter/Inter-Variable.ttf'); font-weight: 100 900; }
+@font-face { font-family: 'HindSiliguri'; src: url('file:///d:/Projects/FarmFelo/Branding/Fonts/HindSiliguri/HindSiliguri-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'HindSiliguri'; src: url('file:///d:/Projects/FarmFelo/Branding/Fonts/HindSiliguri/HindSiliguri-Regular.ttf'); font-weight: 400; }
+
+@page { size: 1600px 1420px; margin: 0; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 44px 48px 40px;
+  width: 1600px; min-height: 1420px;
+  background: #F4F2ED; color: #19211D;
+  font-family: 'Inter', 'HindSiliguri', sans-serif;
+}
+.header {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding-bottom: 22px; border-bottom: 2px solid #DED9CE; margin-bottom: 28px;
+}
+.eyebrow {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #55665D; margin-bottom: 6px;
+}
+h1 {
+  font-family: 'PlusJakartaSans', 'HindSiliguri', sans-serif;
+  font-size: 32px; font-weight: 700; margin: 0; letter-spacing: -0.025em; color: #121C17;
+}
+.subtitle { font-size: 14px; color: #4A5951; margin-top: 6px; }
+.notice {
+  background: #EAE5D9; border: 1px solid #D5CEBE; border-radius: 10px;
+  padding: 10px 16px; max-width: 470px; font-size: 12px; line-height: 1.5; color: #3D4741;
+}
+.notice strong { color: #19211D; }
+
+.section-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: #5A6B62; margin: 0 0 12px;
+}
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 26px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr 0.95fr; gap: 22px; }
+
+.card {
+  background: #FFFFFF; border: 1px solid #E1DCD1; border-radius: 14px;
+  overflow: hidden; display: flex; flex-direction: column;
+  box-shadow: 0 2px 10px rgba(18,28,23,0.03);
+}
+.shot-wrap {
+  background: #ECEAE4; height: 265px; overflow: hidden; border-bottom: 1px solid #E6E1D7;
+  position: relative;
+}
+.shot-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.tag {
+  position: absolute; bottom: 10px; left: 12px;
+  background: rgba(18,28,23,0.88); color: #F7F5F0;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 4px 9px; border-radius: 6px;
+}
+.card-body { padding: 18px 20px 20px; flex: 1; display: flex; flex-direction: column; }
+.card-title {
+  font-family: 'PlusJakartaSans', 'HindSiliguri', sans-serif;
+  font-size: 17px; font-weight: 700; margin: 0 0 3px; color: #121C17;
+}
+.url { font-size: 11px; color: #3D6B52; margin-bottom: 11px; word-break: break-all; font-weight: 500; }
+.takeaways { font-size: 12.5px; line-height: 1.55; color: #35423B; margin: 0; padding-left: 16px; }
+.takeaways li { margin-bottom: 6px; }
+.avoid {
+  margin-top: auto; padding-top: 10px; border-top: 1px dashed #E2DDD2;
+  font-size: 11.5px; color: #8A3F2B; font-weight: 500;
+}
+
+.synthesis {
+  background: #17231E; color: #EEF2EF; border-radius: 14px; padding: 24px 24px 22px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.synthesis .section-label { color: #95B8A5; margin-bottom: 10px; }
+.synthesis h2 {
+  font-family: 'PlusJakartaSans', 'HindSiliguri', sans-serif;
+  font-size: 20px; margin: 0 0 14px; color: #FFFFFF; line-height: 1.3;
+}
+.syn-list { list-style: none; padding: 0; margin: 0; font-size: 12.5px; line-height: 1.58; color: #D4DFD8; }
+.syn-list li { margin-bottom: 11px; padding-left: 16px; position: relative; }
+.syn-list li::before {
+  content: ""; position: absolute; left: 0; top: 7px; width: 6px; height: 6px;
+  border-radius: 50%; background: #D48A29;
+}
+.syn-list strong { color: #FFFFFF; }
+.syn-foot {
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.14);
+  font-size: 11.5px; color: #9DB3A8; line-height: 1.5;
+}
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="eyebrow">FarmFelo (ফার্মফেলো) • Stage 1 Brand Discovery • Separate Reference Material</div>
+      <h1>Competitive & Market Visual Research Board</h1>
+      <div class="subtitle">Live benchmark study of international agricultural platforms and Bangladesh Bangla-first farm apps — analyzed before concept creation.</div>
+    </div>
+    <div class="notice">
+      <strong>Research Integrity Guardrail:</strong> Captured solely for structural, typographic, and positioning study. FarmFelo will <em>never</em> reproduce any reference symbol, leaf mark, split wordmark, color scheme, tagline, or trademarked element.
+    </div>
+  </div>
+
+  <div class="section-label">Part 1 — International Agricultural & Livestock Software Benchmarks</div>
+  <div class="grid-3">
+    <div class="card">
+      <div class="shot-wrap">
+        <span class="tag">Ref A • Global Enterprise</span>
+        <img src="screenshots/agriwebb.png" alt="AgriWebb Media Kit">
+      </div>
+      <div class="card-body">
+        <div class="card-title">AgriWebb</div>
+        <div class="url">agriwebb.com/media-kit &nbsp;•&nbsp; agriwebb.com</div>
+        <ul class="takeaways">
+          <li><strong>Geometric authority:</strong> Simple, flat two-polygon 'A' mark holds unmistakable power on dusty field screens and print kits.</li>
+          <li><strong>System discipline:</strong> PascalCase wordmark (<code>AgriWebb</code>) paired with unified monoline icons and consistent media-kit assets.</li>
+          <li><strong>Lesson for FarmFelo:</strong> Build a bold, non-illustrative symbol with disciplined cross-platform asset rules.</li>
+        </ul>
+        <div class="avoid">Do not copy: Angled chevron 'A', lime-green + deep navy palette.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="shot-wrap">
+        <span class="tag">Ref B • Broad All-in-One</span>
+        <img src="screenshots/farmbrite.png" alt="Farmbrite Website">
+      </div>
+      <div class="card-body">
+        <div class="card-title">Farmbrite</div>
+        <div class="url">farmbrite.com</div>
+        <ul class="takeaways">
+          <li><strong>Human, calm tone:</strong> Benefit-first headlines (<em>"Focus on Your Passion, Not Your Paperwork"</em>) reduce tech intimidation.</li>
+          <li><strong>Communicating breadth:</strong> Organizes diverse farm workflows cleanly into modular pillars rather than crowding the logo.</li>
+          <li><strong>Lesson for FarmFelo:</strong> Keep the logo broad and species-neutral; let warm, grounded copy explain platform depth.</li>
+        </ul>
+        <div class="avoid">Do not copy: Dual-leaf sprout icon, lowercase two-tone split wordmark.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="shot-wrap">
+        <span class="tag">Ref C • Direct Mobile Focus</span>
+        <img src="screenshots/herdwatch.png" alt="Herdwatch Website">
+      </div>
+      <div class="card-body">
+        <div class="card-title">Herdwatch</div>
+        <div class="url">herdwatch.com</div>
+        <ul class="takeaways">
+          <li><strong>Instant recall:</strong> Short, punchy typographic identity designed for quick recognition on mobile and signage.</li>
+          <li><strong>Direct communication:</strong> Plain operational outcomes and clear social proof without buzzword padding.</li>
+          <li><strong>Lesson for FarmFelo:</strong> Keep visual hierarchy crisp, scannable, and mobile-first—while giving FarmFelo a true standalone icon.</li>
+        </ul>
+        <div class="avoid">Do not copy: Tilted cyan text-box badge, chartreuse + cyan palette.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label">Part 2 — Bangladesh Local Market Benchmarks & Strategic White Space</div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="shot-wrap">
+        <span class="tag">Ref D1 • Bangladesh Android</span>
+        <img src="screenshots/farmmate.png" alt="FarmMate Play Store">
+      </div>
+      <div class="card-body">
+        <div class="card-title">FarmMate (খামার বন্ধু)</div>
+        <div class="url">play.google.com/store/apps/details?id=com.khb.farmmate</div>
+        <ul class="takeaways">
+          <li><strong>Bangla-first accessibility:</strong> Conversational Bangla store listing, offline-first utility, and local breeds (<em>দেশি, সোনালি, ব্ল্যাক বেঙ্গল</em>).</li>
+          <li><strong>Brand gap observed:</strong> App icon packs <code>KhB</code> + line + small <code>FarmMate</code> text inside a generic green square—tiny text breaks at 32–48px.</li>
+          <li><strong>Lesson for FarmFelo:</strong> Embrace natural Bangla-first UX, but avoid cramming text inside the app icon.</li>
+        </ul>
+        <div class="avoid">Do not copy: Monogram-in-circle green square, pastel-rainbow species cards.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="shot-wrap">
+        <span class="tag">Ref D2 • Bangladesh Bangla-First</span>
+        <img src="screenshots/khamar.png" alt="Khamar Teamz Lab">
+      </div>
+      <div class="card-body">
+        <div class="card-title">Khamar (খামার)</div>
+        <div class="url">apps.teamzlab.com/khamar</div>
+        <ul class="takeaways">
+          <li><strong>Familiar paper-ledger feel:</strong> Warm off-white background echoes the trusted paper <em>khata</em> (খাতা) and reads comfortably outdoors.</li>
+          <li><strong>Bangla-first authenticity:</strong> Strong natural Bangla UI headlines paired with Taka (৳) and local workflows.</li>
+          <li><strong>Brand gap observed:</strong> Plain green rounded square with white <code>খ</code> is functional, but lacks iconic distinction for vet clinics & pet owners.</li>
+        </ul>
+        <div class="avoid">Do not copy: Plain Bangla letter-in-box badge or flat green-on-white template.</div>
+      </div>
+    </div>
+
+    <div class="synthesis">
+      <div>
+        <div class="section-label">Strategic White Space for FarmFelo</div>
+        <h2>Where FarmFelo (ফার্মফেলো) Wins</h2>
+        <ul class="syn-list">
+          <li><strong>Beyond Generic Green Badges:</strong> Both local competitors use text-inside-green-squares; global peers rely on lime-green leaves or cattle cues. FarmFelo can own refined, non-cliché geometry and rich Bangladesh-rooted palettes.</li>
+          <li><strong>True Cross-Domain Authority:</strong> Neither local app signals veterinary clinical trust or pet-care warmth alongside commercial dairy/poultry management.</li>
+          <li><strong>Bangla-First Craft at Global Quality:</strong> Pair authentic, dignified contemporary Bangla typography (<em>ফার্মফেলো</em>) with a sculpted, font-independent standalone symbol that thrives at 16px and on clinic monitors alike.</li>
+        </ul>
+      </div>
+      <div class="syn-foot">
+        Captured live via verified browser sessions • Stage 1 Discovery Artifact • Keep separate from proposed FarmFelo concepts.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

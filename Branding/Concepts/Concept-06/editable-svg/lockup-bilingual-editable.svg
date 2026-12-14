@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120">
+  <title>FarmFelo (ফার্মফেলো) - Matra Seal - Editable Source</title>
+  <defs>
+    <style>
+      .bn { font-family: 'Hind Siliguri', 'Hind Siliguri', 'Noto Sans Bengali', sans-serif; font-weight: 700; font-size: 52px; }
+      .en { font-family: 'Manrope', 'Plus Jakarta Sans', 'Inter', sans-serif; font-weight: 700; font-size: 21px; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+  <g transform="translate(20,18) scale(0.84)">
+<path d="M 14 18.5 C 14 15.5 16.5 13 19.5 13 H 84.5 C 87.3 13 89 16 87.6 18.4 L 83.6 25.1 C 82.6 26.9 80.7 28 78.6 28 H 19.5 C 16.5 28 14 25.5 14 22.5 Z" fill="#1C252C"/>
+<path d="M 24 26 H 39.5 V 82 C 39.5 85.3 36.8 88 33.5 88 H 28.5 C 26 88 24 86 24 83.5 Z" fill="#1C252C"/>
+<path d="M 39.5 40 H 65 C 78.8 40 88.5 49.4 88.5 62 C 88.5 71.8 82.2 79.8 72.8 82.4 C 69.5 83.3 66.2 81.1 65.7 77.7 C 65.2 74.4 67.4 71.4 70.6 70.4 C 74.6 69.1 76.6 66 76.6 62 C 76.6 56.2 72.1 52.5 65 52.5 H 39.5 Z" fill="#3D6B52"/>
+<circle cx="56.5" cy="67" r="7.4" fill="#C85D3B"/>
+  </g>
+  <text x="124" y="66" class="bn" fill="#1A2227">ফার্মফেলো</text>
+  <text x="126" y="96" class="en" fill="#1C252C">FarmFelo</text>
+</svg>

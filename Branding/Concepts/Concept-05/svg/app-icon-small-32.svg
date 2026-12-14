@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.0 32.0" width="32" height="32" role="img">
+  <title>FarmFelo The Field Folio Small Icon 32px</title>
+  <rect x="0" y="0" width="32" height="32" rx="7.5" fill="#1C252C"/>
+  <g transform="translate(5.5,5.5) scale(0.21)">
+<path d="M 11 40 C 11 36.4 14.2 33.7 17.7 34.4 L 42.8 39.2 C 45.2 39.7 47 41.8 47 44.3 V 83.5 C 47 86.5 44.2 88.7 41.3 88 L 15 81.6 C 12.6 81 11 78.9 11 76.5 Z" fill="#FFFFFF"/>
+<path d="M 89 40 C 89 36.4 85.8 33.7 82.3 34.4 L 57.2 39.2 C 54.8 39.7 53 41.8 53 44.3 V 83.5 C 53 86.5 55.8 88.7 58.7 88 L 85 81.6 C 87.4 81 89 78.9 89 76.5 Z" fill="#7FD0A3"/>
+<path d="M 50 11 C 50 11 61 19.8 61 27 C 61 32.8 56.1 37.5 50 37.5 C 43.9 37.5 39 32.8 39 27 C 39 19.8 50 11 50 11 Z" fill="#EA8260"/>
+  </g>
+</svg>

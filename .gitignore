@@ -1,0 +1,32 @@
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/windows/flutter/ephemeral/
+**/android/.gradle/
+**/android/local.properties
+**/android/app/.cxx/
+**/android/key.properties
+
+# Release binaries (published under GitHub Releases)
+releases/
+
+# Signing secrets & environment
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log

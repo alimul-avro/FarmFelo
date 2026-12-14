@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.0 120.0" width="120" height="120" role="img">
+  <title>FarmFelo Living Plots - Standalone Symbol — Monochrome White</title>
+  <g transform="translate(10,10)">
+<path d="M 12 27 C 12 18.7 18.7 12 27 12 H 42 C 44.2 12 46 13.8 46 16 V 32 C 46 39.7 39.7 46 32 46 H 16 C 13.8 46 12 44.2 12 42 Z" fill="#FFFFFF"/>
+<path d="M 54 16 C 54 13.8 55.8 12 58 12 H 70 C 79.9 12 88 20.1 88 30 V 42 C 88 44.2 86.2 46 84 46 H 72 C 62.1 46 54 37.9 54 28 Z" fill="#FFFFFF"/>
+<path d="M 12 58 C 12 55.8 13.8 54 16 54 H 28 C 37.9 54 46 62.1 46 72 V 84 C 46 86.2 44.2 88 42 88 H 30 C 20.1 88 12 79.9 12 70 Z" fill="#FFFFFF"/>
+<path d="M 54 68 C 54 60.3 60.3 54 68 54 H 84 C 86.2 54 88 55.8 88 58 V 73 C 88 81.3 81.3 88 73 88 H 58 C 55.8 88 54 86.2 54 84 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

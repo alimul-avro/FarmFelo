@@ -1,0 +1,200 @@
+/* ============================================================================
+   FarmFelo (ফার্মফেলো) — Approved Concept 06 (Matra Seal) Design Tokens
+   Palette: Direction 3 — Ink & Harvest (কালি ও ফসল)
+   Fonts: SIL OFL 1.1 bundled directly from ../../Branding/Fonts/
+   ============================================================================ */
+
+@font-face { font-family: 'Hind Siliguri'; src: url('../../../Branding/Fonts/HindSiliguri/HindSiliguri-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Hind Siliguri'; src: url('../../../Branding/Fonts/HindSiliguri/HindSiliguri-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Hind Siliguri'; src: url('../../../Branding/Fonts/HindSiliguri/HindSiliguri-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Hind Siliguri'; src: url('../../../Branding/Fonts/HindSiliguri/HindSiliguri-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+@font-face { font-family: 'Noto Sans Bengali'; src: url('../../../Branding/Fonts/NotoSansBengali/NotoSansBengali-Variable.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url('../../../Branding/Fonts/Manrope/Manrope-Variable.ttf') format('truetype'); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('../../../Branding/Fonts/Inter/Inter-Variable.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+
+@font-face { font-family: 'IBM Plex Mono'; src: url('../../../Branding/Fonts/IBMPlexMono/IBMPlexMono-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../../../Branding/Fonts/IBMPlexMono/IBMPlexMono-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'IBM Plex Mono'; src: url('../../../Branding/Fonts/IBMPlexMono/IBMPlexMono-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Approved Concept 06 — Ink & Harvest Brand Tokens */
+  --brand-ink: #1C252C;
+  --brand-ink-hover: #2C3944;
+  --brand-olive: #3D6B52;
+  --brand-olive-hover: #315943;
+  --brand-olive-soft: #E9F2EC;
+  --brand-terracotta: #C85D3B;
+  --brand-terracotta-hover: #B04F30;
+  --brand-terracotta-soft: #FAECE7;
+  --brand-bark: #6E5A4B;
+
+  /* Surfaces & Backgrounds (Warm Book Cream) */
+  --bg-canvas: #FAF7F2;
+  --bg-secondary: #F2EDE4;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --bg-inset: #EFEAE0;
+  --bg-hover: #F5F0E8;
+  --bg-active-nav: #E8EFEA;
+
+  /* Borders */
+  --border-subtle: #E5DFD5;
+  --border-strong: #CCC4B6;
+  --border-focus: #3D6B52;
+
+  /* Text (WCAG AAA Primary, AA+ Secondary) */
+  --text-primary: #1A2227;
+  --text-secondary: #535E65;
+  --text-muted: #68737A;
+  --text-disabled: #9BA3A8;
+  --text-on-brand: #FAF7F2;
+  --text-on-olive: #FFFFFF;
+  --text-link: #2E5A43;
+
+  /* Semantic Status (Never communicated by color alone — paired with icon + text) */
+  --status-positive: #266E49;
+  --status-positive-bg: #E7F4EC;
+  --status-positive-border: #B8DFC9;
+
+  --status-warning: #A26210;
+  --status-warning-bg: #FDF3E2;
+  --status-warning-border: #EDD09D;
+
+  --status-error: #B23D31;
+  --status-error-bg: #FCEBE9;
+  --status-error-border: #ECC0BB;
+
+  --status-info: #245D70;
+  --status-info-bg: #E6F2F6;
+  --status-info-border: #B4D7E2;
+
+  /* Chart Series (6 distinct Ink & Harvest tones) */
+  --chart-1: #3D6B52;
+  --chart-2: #C85D3B;
+  --chart-3: #1C252C;
+  --chart-4: #C98223;
+  --chart-5: #28667A;
+  --chart-6: #7B6656;
+  --chart-grid: #E6E0D6;
+
+  /* Typography */
+  --font-display-bn: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+  --font-body-bn: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+  --font-display-en: 'Manrope', 'Inter', sans-serif;
+  --font-body-en: 'Inter', 'Manrope', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Noto Sans Bengali', monospace;
+
+  --font-display: var(--font-display-bn);
+  --font-body: var(--font-body-bn);
+
+  /* Spacing */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px;
+
+  /* Radii */
+  --r-xs: 4px; --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-xl: 20px; --r-pill: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(26, 34, 39, 0.05);
+  --shadow-sm: 0 2px 8px rgba(26, 34, 39, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 34, 39, 0.10);
+  --shadow-lg: 0 18px 42px rgba(26, 34, 39, 0.18);
+
+  /* Sizing */
+  --sidebar-w: 256px;
+  --sidebar-collapsed-w: 72px;
+  --topbar-h: 60px;
+  --bottom-nav-h: 66px;
+  --input-h: 40px;
+  --btn-h: 40px;
+
+  /* Motion */
+  --t-fast: 120ms ease;
+  --t-base: 180ms cubic-bezier(0.2, 0, 0, 1);
+  --t-slow: 260ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Approved Concept 06 — Dark Mode Ink & Harvest (Deep Ledger Slate) */
+  --brand-ink: #E6ECEF;
+  --brand-ink-hover: #FFFFFF;
+  --brand-olive: #6AB88D;
+  --brand-olive-hover: #7EC9A0;
+  --brand-olive-soft: rgba(106, 184, 141, 0.14);
+  --brand-terracotta: #EA8260;
+  --brand-terracotta-hover: #F29677;
+  --brand-terracotta-soft: rgba(234, 130, 96, 0.15);
+  --brand-bark: #B8A392;
+
+  --bg-canvas: #11161A;
+  --bg-secondary: #151C21;
+  --bg-surface: #1A2228;
+  --bg-elevated: #212B33;
+  --bg-inset: #13191E;
+  --bg-hover: #243038;
+  --bg-active-nav: rgba(106, 184, 141, 0.14);
+
+  --border-subtle: #27323B;
+  --border-strong: #3B4A56;
+  --border-focus: #6AB88D;
+
+  --text-primary: #F3F0EA;
+  --text-secondary: #A4AEB5;
+  --text-muted: #849098;
+  --text-disabled: #556068;
+  --text-on-brand: #11161A;
+  --text-on-olive: #0D1912;
+  --text-link: #76C79A;
+
+  --status-positive: #63C28E;
+  --status-positive-bg: rgba(99, 194, 142, 0.14);
+  --status-positive-border: rgba(99, 194, 142, 0.34);
+
+  --status-warning: #ECB152;
+  --status-warning-bg: rgba(236, 177, 82, 0.14);
+  --status-warning-border: rgba(236, 177, 82, 0.34);
+
+  --status-error: #EE7C70;
+  --status-error-bg: rgba(238, 124, 112, 0.14);
+  --status-error-border: rgba(238, 124, 112, 0.34);
+
+  --status-info: #6DB8CE;
+  --status-info-bg: rgba(109, 184, 206, 0.14);
+  --status-info-border: rgba(109, 184, 206, 0.34);
+
+  --chart-1: #6AB88D;
+  --chart-2: #EA8260;
+  --chart-3: #CBD6DD;
+  --chart-4: #ECB152;
+  --chart-5: #6DB8CE;
+  --chart-6: #B8A392;
+  --chart-grid: #27323B;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.56);
+}
+
+html[lang="en"] {
+  --font-display: var(--font-display-en);
+  --font-body: var(--font-body-en);
+}
+
+html[lang="bn"] {
+  --font-display: var(--font-display-bn);
+  --font-body: var(--font-body-bn);
+}
+
+@media (max-width: 799px) {
+  :root {
+    --input-h: 46px;
+    --btn-h: 46px;
+  }
+}
