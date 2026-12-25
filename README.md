@@ -1,42 +1,153 @@
-# FarmFelo (ফার্মফেলো)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-dark-1024w.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-light-1024w.png">
+    <img src="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-light-1024w.png" width="440" alt="ফার্মফেলো · FarmFelo">
+  </picture>
+</p>
 
-> **Official Brand Name:** **ফার্মফেলো** *(Primary — Bangla First)* / **FarmFelo** *(Secondary — English Mandatory)*  
-> **Tagline:** `প্রতিটি প্রাণীর যত্ন, পুরো খামারের স্পষ্ট হিসাব।` / `Care for every animal. Clarity for every farm.`  
-> **Approved Identity:** **Concept 06 — Matra Seal (`মাত্রা মুদ্রা`) / Ink & Harvest (`কালি ও ফসল`)** *(Frozen)*  
-> **Release Status:** **v1.0.0+1 — Stage 4 Production Implementation, Testing, Windows x64 Portable Release & Signed Android APK COMPLETE**
+<p align="center">
+  <strong>প্রতিটি প্রাণীর যত্ন, পুরো খামারের স্পষ্ট হিসাব।</strong><br>
+  <strong>Care for every animal. Clarity for every farm.</strong><br>
+  Offline-first farm, livestock and poultry management for <strong>Windows</strong> and <strong>Android</strong> — encrypted SQLite, Bangla &amp; English.
+</p>
+
+<p align="center">
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?style=flat-square&label=latest%20release&color=2F5D3A" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Windows-x64%20portable-2F5D3A?style=flat-square&logo=windows11&logoColor=white" alt="Windows x64 portable">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Built with Flutter">
+  <img src="https://img.shields.io/badge/SQLite-Encrypted%20local%20database-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Encrypted local SQLite database">
+  <img src="https://img.shields.io/badge/Tests-16%2F16%20passing-1F7A3D?style=flat-square" alt="16 of 16 tests passing">
+  <img src="https://img.shields.io/badge/Bangla%20%2B%20English-bilingual-B4532A?style=flat-square" alt="Bangla and English">
+</p>
+
+<p align="center">
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2F5D3A?style=for-the-badge&logo=windows11&logoColor=white" alt="Download FarmFelo for Windows"></a>
+  <a href="#documentation"><img src="https://img.shields.io/badge/Docs-Guides%20%26%20reports-1F2937?style=for-the-badge&logo=readthedocs&logoColor=white" alt="FarmFelo documentation"></a>
+</p>
+
+<p align="center">
+  <sub>Windows x64 portable zip on GitHub Releases &nbsp;·&nbsp; Android from the same Flutter project &nbsp;·&nbsp; Argon2id PIN &nbsp;·&nbsp; 16/16 tests passing &nbsp;·&nbsp; বাংলা ও English</sub>
+</p>
 
 ---
 
-## Release Deliverables Ready to Use
+## Preview — approved design previews
 
-| Deliverable | Path | Verification |
-|---|---|---|
-| **Windows x64 Portable Release** | [`releases/windows/FarmFelo-1.0.0-win64/`](./releases/windows/FarmFelo-1.0.0-win64/) (`45.70 MB`) | Built via MSVC 2022 Release (`farmfelo.exe` + all DLLs + `data/`), live-launched, verified DPAPI-encrypted SQLite ciphertext on disk (`PlainSqliteHeader=False`). |
-| **Signed Android Release APK (`API 24+`)** | [`releases/android/farmfelo-1.0.0-release.apk`](./releases/android/farmfelo-1.0.0-release.apk) (`83.84 MB`) | Built via Gradle/SDK 37, signed with 4096-bit RSA release keystore (outside repo), verified via `apksigner` (`Verifies`, v2) & `aapt2` (`arm64-v8a`, `armeabi-v7a`, `x86_64`). *Physical device install pending connected Android hardware.* |
-| **Production Flutter Codebase** | [`farmfelo_app/`](./farmfelo_app/) | 112 concrete SQLite tables + FTS5 (`113` schema objects), all 7 Core Structures, all 16 interactive modules, **16/16 automated tests & synthetic benchmark passing**. |
+> These images come from the approved design set in [`Design/Screenshots/`](Design/Screenshots/) (desktop 1440×900, Android 390×844, module views). They show the approved interface design and are not screenshots of the packaged Windows build.
 
----
+| Desktop — English, Light | Desktop — English, Dark |
+| :---: | :---: |
+| ![FarmFelo desktop dashboard, English light theme](Design/Screenshots/Desktop/03-dashboard-en-light.png) | ![FarmFelo desktop dashboard, English dark theme](Design/Screenshots/Desktop/04-dashboard-en-dark.png) |
+| **Veterinary Desk — SOAP record** | **Offline Knowledge Library** |
+| ![FarmFelo Veterinary Desk with a SOAP clinical record](Design/Screenshots/Modules/07-vet-desk-soap-drawer.png) | ![FarmFelo offline veterinary knowledge library](Design/Screenshots/Modules/08-knowledge-library-offline.png) |
+| **Android — English, Light** | **Android — বাংলা, Dark** |
+| ![FarmFelo Android dashboard in English](Design/Screenshots/Android/03-dashboard-en-light-390x844.png) | ![FarmFelo Android dashboard in Bangla, dark theme](Design/Screenshots/Android/02-dashboard-bn-dark-390x844.png) |
 
-## Four-Stage Project Completion Ledger
-
-| Stage | Scope | Status | Primary Reference |
-|---|---|---|---|
-| **Stage 1 (Prompt 1 of 4)** | Logo Design, Brand Identity, Color Palette, SIL OFL 1.1 Typography & Brand Guide | **APPROVED & FROZEN — Concept 06** | [`Branding/Concepts/Concept-06/`](./Branding/Concepts/Concept-06/) |
-| **Stage 2 (Prompt 2 of 4)** | Complete UI/UX Design System, 10-Viewport Responsive Layouts & Interactive Prototype | **APPROVED** | [`Design/DESIGN_APPROVAL_REPORT.md`](./Design/DESIGN_APPROVAL_REPORT.md) |
-| **Stage 3 (Prompt 3 of 4)** | Technical Blueprint, System Architecture & Database Design | **APPROVED & RECONCILED** | [`Docs/Architecture/AUTHORITATIVE_TABLE_INVENTORY.md`](./Docs/Architecture/AUTHORITATIVE_TABLE_INVENTORY.md) |
-| **Stage 4 (Prompt 4 of 4)** | Production Flutter App, Encrypted DB, Testing, Benchmarks, Packaging & Handover | **COMPLETE (v1.0.0+1)** | [`Docs/FINAL_RELEASE_REPORT.md`](./Docs/FINAL_RELEASE_REPORT.md) |
+More approved previews are in [`Design/Screenshots/`](Design/Screenshots/) — Desktop, Android, Modules, Responsive and Themes.
 
 ---
 
-## Essential Documentation
+## Download & install
 
-- **[`Docs/FINAL_RELEASE_REPORT.md`](./Docs/FINAL_RELEASE_REPORT.md)** — Complete Stage 4 handover report, SHA-256 hashes, test & benchmark telemetry
-- **[`Docs/IMPLEMENTATION_STATUS.md`](./Docs/IMPLEMENTATION_STATUS.md)** — Matrix of all 7 Core Structures, 112 tables + FTS5, and 16 UI modules
-- **[`Docs/WINDOWS_DISTRIBUTION_GUIDE.md`](./Docs/WINDOWS_DISTRIBUTION_GUIDE.md)** — Running the portable Windows x64 application
-- **[`Docs/ANDROID_INSTALLATION_GUIDE.md`](./Docs/ANDROID_INSTALLATION_GUIDE.md)** — Installing the signed Android APK (`API 24+`)
-- **[`Docs/BACKUP_RESTORE_USER_GUIDE.md`](./Docs/BACKUP_RESTORE_USER_GUIDE.md)** — Portable encrypted `.farmfelo` backup & safe restore guide (Windows ↔ Android)
-- **[`Docs/DEVELOPMENT_SETUP.md`](./Docs/DEVELOPMENT_SETUP.md)** & **[`Docs/BUILD_GUIDE.md`](./Docs/BUILD_GUIDE.md)** — Reproducible local builds & release signing
-- **[`Docs/TESTING_GUIDE.md`](./Docs/TESTING_GUIDE.md)** — Running all 16 automated tests & synthetic performance benchmark
-- **[`Docs/DATABASE_MIGRATIONS.md`](./Docs/DATABASE_MIGRATIONS.md)** — Encrypted SQLite schema (`v1 → v2`) & pre-migration snapshot protocol
-- **[`Docs/KNOWN_LIMITATIONS.md`](./Docs/KNOWN_LIMITATIONS.md)** — Transparent verification scope, engineering adjustments & v1.1 roadmap
-- **[`CHANGELOG.md`](./CHANGELOG.md)** — v1.0.0 release notes
+Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/FarmFelo/releases/latest)**.
+
+### Windows (x64, portable)
+
+1. Download `FarmFelo-v1.0.1-win64-portable.zip`.
+2. Extract the **whole zip** to a folder you like. Keep `farmfelo.exe`, the DLLs and the `data` folder together.
+3. Run `farmfelo.exe`. No installer or admin rights are needed.
+
+- On first launch, set up your farm profile and local PIN. The PIN is protected with Argon2id.
+- Builds from v1.0.1 check GitHub Releases and can install a new version in one click.
+- If Windows SmartScreen shows a warning, choose **More info → Run anyway** only if you trust the download.
+
+### Android
+
+The Android app lives in the same Flutter project (`farmfelo_app/`). A prebuilt APK is not attached to GitHub Releases yet. Build it with `flutter build apk --release` (signing steps are in [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md)); device and installation notes are in [Docs/ANDROID_INSTALLATION_GUIDE.md](Docs/ANDROID_INSTALLATION_GUIDE.md).
+
+---
+
+## Why FarmFelo?
+
+FarmFelo brings the whole farm into one local app: animals, poultry batches, pets, daily work, veterinary care, feed and medicine stock, sales, purchases, loans and the cashbook. It is Bangla-first, works offline, and keeps farm records encrypted on disk.
+
+### Highlights
+
+- **Every farm in one workspace.** Multi-farm workspaces; buildings, sheds and pens with live capacity bars; employees, attendance, salaries, customers and suppliers.
+- **Livestock, batch poultry and pets.** Individual cattle, buffalo, goat and sheep profiles with QR IDs, weights, ADG and movements. Batch poultry (Broiler, Layer, Sonali, Native, Duck, Quail) with daily bird-count reconciliation, mortality %, egg laying %, FCR and batch P&amp;L. Pet health cards with microchips and vaccinations.
+- **Daily operations and a real vet desk.** Milk, feed, water, task, vaccination and breeding logs. A structured S-O-A-P clinical desk with no AI diagnosis. Medicine withdrawal alerts appear on the dashboard, the vet desk and on milk records, which are flagged as discarded during withdrawal.
+- **Inventory, sales and exact accounting.** Auditable stock movements with non-negative stock and low-stock alerts. Invoices with partial payments and refunds via Cash, bKash, Nagad, Rocket or Bank. Integer poisha accounting (1 BDT = 100 poisha), and loans kept strictly separate as liabilities — never as revenue.
+- **Offline veterinary knowledge library.** SQLite FTS5 search with Bangla ↔ English ↔ scientific synonym expansion (খুরারোগ ↔ FMD, রানীক্ষেত ↔ Newcastle, ম্যাস্টাইটিস ↔ Mastitis). Starter guides with attribution and trust badges, safe local PDF/TXT/MD import, an in-app PDF viewer and a veterinarian approval queue.
+- **Encrypted backup and safe restore.** Chunked 1 MiB Argon2id + AES-256-GCM `.farmfelo` archives with a manifest and SHA-256 checksums, ZIP-slip protection, Windows ↔ Android re-encryption, Replace All or safe UUIDv7 merge, and automatic pre-restore snapshots.
+- **Security, roles and bilingual design.** Argon2id PIN lock with optional biometrics, seven roles, strict clinical provenance (`vet_authored` vs `owner_reported`), a redacting crash-safe logger, Bangla-first and English UI, and PDF/XLSX/CSV exports.
+- **Stays current.** v1.0.1 adds automatic GitHub Releases update detection and one-click self-update on Windows.
+
+### Under the hood
+
+| Area | Details |
+| --- | --- |
+| Database | 112 relational tables + 1 FTS5 search table (113 schema objects), encrypted with SQLite3MC, WAL mode, foreign keys enforced |
+| Migrations | `v1 → v2` engine with pre-migration `VACUUM INTO` snapshots, integrity checks and a SHA-256 migration ledger |
+| Backups | `.farmfelo` archives: chunked Argon2id + AES-256-GCM, manifest, SHA-256 checksums, safe merge |
+| Exports | PDF, XLSX and CSV reports |
+| Verification | 16/16 automated tests and the synthetic benchmark pass; see [Docs/TESTING_GUIDE.md](Docs/TESTING_GUIDE.md) |
+| Platforms | Windows x64 portable release; Android from the same Flutter project (`farmfelo_app/`) |
+
+---
+
+## Project status
+
+- **v1.0.1** is the current Windows x64 portable release (auto-update enabled).
+- The GitHub release ships the **Windows build only**. Android packages are built from the same Flutter project (`farmfelo_app/`); see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md).
+- Approved identity: **Concept 06 — Matra Seal (মাত্রা মুদ্রা) / Ink & Harvest (কালি ও ফসল)**, documented in [`Branding/Brand-Guide/`](Branding/Brand-Guide/).
+- Verification scope, engineering notes and the roadmap are in [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md).
+
+---
+
+## Documentation
+
+| Guide | What it covers |
+| --- | --- |
+| [Docs/FINAL_RELEASE_REPORT.md](Docs/FINAL_RELEASE_REPORT.md) | Release handover, hashes, test and benchmark results |
+| [Docs/IMPLEMENTATION_STATUS.md](Docs/IMPLEMENTATION_STATUS.md) | Seven core structures, 112 tables + FTS5, 16 UI modules |
+| [Docs/Architecture/AUTHORITATIVE_TABLE_INVENTORY.md](Docs/Architecture/AUTHORITATIVE_TABLE_INVENTORY.md) | Authoritative database table inventory |
+| [Docs/WINDOWS_DISTRIBUTION_GUIDE.md](Docs/WINDOWS_DISTRIBUTION_GUIDE.md) | Running the portable Windows build |
+| [Docs/ANDROID_INSTALLATION_GUIDE.md](Docs/ANDROID_INSTALLATION_GUIDE.md) | Device requirements and Android installation |
+| [Docs/BACKUP_RESTORE_USER_GUIDE.md](Docs/BACKUP_RESTORE_USER_GUIDE.md) | `.farmfelo` backup and safe restore |
+| [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md) · [Docs/DEVELOPMENT_SETUP.md](Docs/DEVELOPMENT_SETUP.md) | Local builds and release signing |
+| [Docs/TESTING_GUIDE.md](Docs/TESTING_GUIDE.md) | Running the 16 automated tests and benchmark |
+| [Docs/DATABASE_MIGRATIONS.md](Docs/DATABASE_MIGRATIONS.md) | Encrypted schema migrations and snapshot protocol |
+| [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md) | Verification scope, notes and roadmap |
+| [Docs/PROJECT-HANDBOOK.md](Docs/PROJECT-HANDBOOK.md) | Project handbook |
+| [CHANGELOG.md](CHANGELOG.md) | Release history |
+
+---
+
+## Build from source
+
+The Flutter app lives in [`farmfelo_app/`](farmfelo_app/). **Requirements:** Flutter SDK, Visual Studio 2022 with **Desktop development with C++** for Windows, and the Android SDK for Android builds.
+
+```powershell
+cd farmfelo_app
+flutter pub get
+flutter test --reporter expanded
+flutter run -d windows
+flutter build windows --release
+flutter build apk --release   # requires android/key.properties, see Docs/BUILD_GUIDE.md
+```
+
+See [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md) and [Docs/DEVELOPMENT_SETUP.md](Docs/DEVELOPMENT_SETUP.md) for full setup, signing and packaging steps.
+
+## Security & offline design
+
+- Encrypted local database (SQLite3MC), Argon2id PIN lock, optional biometric unlock and seven roles.
+- Clinical records keep provenance: veterinarian-authored entries are separated from owner-reported notes.
+- No core feature needs internet, and backups are encrypted and verified before restore.
+- Details: [Docs/Architecture/SECURITY_THREAT_MODEL.md](Docs/Architecture/SECURITY_THREAT_MODEL.md), [Docs/BACKUP_RESTORE_USER_GUIDE.md](Docs/BACKUP_RESTORE_USER_GUIDE.md) and [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md).
+
+## Brand & license
+
+Official brand name: **ফার্মফেলো** (primary) / **FarmFelo** (secondary). The approved identity is **Concept 06 — Matra Seal / Ink & Harvest**, with files in [`Branding/Concepts/Concept-06/`](Branding/Concepts/Concept-06/) and guidelines in [`Branding/Brand-Guide/`](Branding/Brand-Guide/).
+
+FarmFelo has no open-source license yet. Please open an issue before reusing the code.
