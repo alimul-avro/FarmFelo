@@ -50,7 +50,7 @@ dependencies:
   # Local Notifications, Connectivity & Isolated Knowledge Update Client
   flutter_local_notifications: ^23.0.0
   timezone: ^0.11.0
-  connectivity_plus: ^6.1.4
+  connectivity_plus: ^7.3.2
   dio: ^5.8.0+1
 
 dev_dependencies:
