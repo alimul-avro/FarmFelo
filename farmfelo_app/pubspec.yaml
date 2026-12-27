@@ -44,7 +44,7 @@ dependencies:
   fl_chart: ^0.71.0
   flutter_svg: ^2.1.0
   qr_flutter: ^4.1.0
-  uuid: ^4.5.1
+  uuid: ^4.7.0
   intl: any
 
   # Local Notifications, Connectivity & Isolated Knowledge Update Client
