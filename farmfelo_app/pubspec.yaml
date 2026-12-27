@@ -35,7 +35,7 @@ dependencies:
   image: ^4.5.4
 
   # Bengali HarfBuzz PDF Generation, Preview & Spreadsheets
-  pdf: ^3.13.0
+  pdf: ^3.14.0
   bangla_pdf_fixer: ^3.1.0
   printing: ^5.14.2
   csv: ^6.0.0
