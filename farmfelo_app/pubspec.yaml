@@ -14,7 +14,7 @@ dependencies:
 
   # State Management & Navigation
   flutter_riverpod: ^2.6.1
-  go_router: ^14.8.1
+  go_router: ^18.2.1
 
   # Local Encrypted Database (Drift + sqlite3 v3 Native Assets sqlite3mc + FTS5)
   drift: ^2.26.0
