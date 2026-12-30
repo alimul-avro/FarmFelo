@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/backup_restore_service.dart';
 import 'package:farmfelo/core/database/encrypted_database.dart';
 import 'package:farmfelo/core/database/secure_key_vault.dart';
@@ -124,7 +125,7 @@ class FarmFeloAppController extends ChangeNotifier {
     FoundationSeedService.seedReferenceData(db);
 
     final identityRepo = IdentityRepository(db);
-    await identityRepo.registerCurrentDevice(appVersion: '1.0.0+1');
+    await identityRepo.registerCurrentDevice(appVersion: kAppVersion);
 
     final controller = FarmFeloAppController._(
       db: db,
