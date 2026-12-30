@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:archive/archive_io.dart';
+import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/crypto_envelope.dart';
 import 'package:farmfelo/core/database/encrypted_database.dart';
 import 'package:farmfelo/core/database/schema_ddl.dart';
@@ -80,7 +81,7 @@ class BackupRestoreService {
     required UserContext actor,
     required File outputBackupFile,
     required String password,
-    String appVersion = '1.0.0+1',
+    String appVersion = kAppVersion,
   }) async {
     RbacPolicyService.requirePermission(actor, PermissionKeys.backupCreate);
     if (password.length < 6) {

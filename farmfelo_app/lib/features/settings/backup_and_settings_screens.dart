@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:farmfelo/app/app_controller.dart';
 import 'package:farmfelo/app/widgets/farmfelo_ui_kit.dart';
+import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/backup_restore_service.dart';
 import 'package:farmfelo/core/security/rbac.dart';
 import 'package:farmfelo/core/theme/concept06_theme.dart';
@@ -406,7 +407,7 @@ class SettingsScreen extends StatelessWidget {
                   children: <Widget>[
                     const Concept06Logo(height: 36),
                     const Spacer(),
-                    FfBadge(label: 'v1.0.0 • Concept 06', foreground: tk.brandOlive, background: tk.brandOliveSoft),
+                    FfBadge(label: 'v$kAppVersion • Concept 06', foreground: tk.brandOlive, background: tk.brandOliveSoft),
                   ],
                 ),
                 const SizedBox(height: 6),
@@ -491,7 +492,7 @@ class SettingsScreen extends StatelessWidget {
                       onPressed: () => showLicensePage(
                         context: context,
                         applicationName: 'FarmFelo (ফার্মফেলো)',
-                        applicationVersion: '1.0.0+1',
+                        applicationVersion: kAppVersion,
                         applicationLegalese:
                             'Concept 06 — Matra Seal / Ink & Harvest.\n'
                             'Bundled Fonts (SIL OFL 1.1): Hind Siliguri, Noto Sans Bengali, Manrope, Inter, IBM Plex Mono.\n'

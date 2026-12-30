@@ -2,6 +2,11 @@
 
 All notable changes to FarmFelo are documented in this file.
 
+## [1.0.2]
+
+- The updater no longer offers the version that is already installed.
+- Windows updates are installed only when they match the SHA-256 published by GitHub.
+
 ## [1.0.0] — 2026-11-22 (Stage 4 Production Release)
 
 ### Added — Core Platform & Architecture
