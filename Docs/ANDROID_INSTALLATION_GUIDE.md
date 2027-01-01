@@ -26,7 +26,7 @@
 |---|---|---|
 | `USE_BIOMETRIC` | Optional fingerprint/face unlock when local App PIN Lock is enabled | Yes |
 | `POST_NOTIFICATIONS` | Local offline reminders for vaccinations, withdrawal periods, and farm tasks | Yes |
-| `INTERNET` / `ACCESS_NETWORK_STATE` | Only used if you explicitly request reference metadata update checks | Yes (100% offline capable) |
+| `INTERNET` / `ACCESS_NETWORK_STATE` | Only used for updates and local sync. Each has its own switch and is off until you turn it on | Yes (100% offline capable) |
 
 - `android:allowBackup="false"` and strict `data_extraction_rules.xml` are enforced so Android Auto Backup **never** silently uploads your private encrypted farm or veterinary database to cloud storage.
 

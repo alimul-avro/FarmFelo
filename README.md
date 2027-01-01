@@ -85,6 +85,25 @@ FarmFelo is private by default. **It makes no connection until you allow it**, a
 - Android has one network permission for everything. It can't be limited to updates, so the **Internet access** switch is enforced by FarmFelo itself. The code is in [`app_updater.dart`](farmfelo_app/lib/core/services/app_updater.dart).
 - On Android, the first update may ask you to allow FarmFelo to install updates.
 
+## Local sync
+
+Use FarmFelo on more than one device and keep them equal over your own Wi-Fi or network. **Local sync is off until you turn it on** in Settings. It needs no account, no server and no internet, and works with **Internet access** turned off.
+
+1. Turn on **Local sync** on both devices and leave that page open on the PC.
+2. On the other device, choose the PC from the list. Both show the same 6-digit number.
+3. Compare the numbers and allow it on both. From then on they connect by themselves.
+
+- **Shared:** farms, animals, poultry batches, daily work, veterinary records, stock, sales, purchases, the cashbook, imported references and user profiles.
+- **Stays on each device:** language, theme, backups, the audit log and who uses the device.
+- **Encrypted.** Every connection is encrypted with XChaCha20-Poly1305 and keys of its own. Only devices that you allowed can connect, and only from private network addresses. While the switch is off, no port is open and nothing is sent.
+- **Works after a break.** Each device keeps working alone and catches up when they meet again. If both changed the same entry, the newer change counts.
+- At least one of the devices must be a Windows PC, because phones don't wait for connections. Use the same version of FarmFelo on all of them.
+- **Sync is not a backup.** What you delete on one device is deleted on the others too.
+- Profiles and their PINs work on every connected device. Two devices that were set up separately keep both farms, and you can switch between them.
+- Only people who may make backups can see and change local sync.
+
+The code is in [`local_sync`](farmfelo_app/lib/core/local_sync/).
+
 ---
 
 ## Why FarmFelo?
@@ -100,6 +119,7 @@ FarmFelo brings the whole farm into one local app: animals, poultry batches, pet
 - **Offline veterinary knowledge library.** SQLite FTS5 search with Bangla ↔ English ↔ scientific synonym expansion (খুরারোগ ↔ FMD, রানীক্ষেত ↔ Newcastle, ম্যাস্টাইটিস ↔ Mastitis). Starter guides with attribution and trust badges, safe local PDF/TXT/MD import, an in-app PDF viewer and a veterinarian approval queue.
 - **Encrypted backup and safe restore.** Chunked 1 MiB Argon2id + AES-256-GCM `.farmfelo` archives with a manifest and SHA-256 checksums, ZIP-slip protection, Windows ↔ Android re-encryption, Replace All or safe UUIDv7 merge, and automatic pre-restore snapshots.
 - **Security, roles and bilingual design.** Argon2id PIN lock with optional biometrics, seven roles, strict clinical provenance (`vet_authored` vs `owner_reported`), a redacting crash-safe logger, Bangla-first and English UI, and PDF/XLSX/CSV exports.
+- **Your devices, in step.** Optional [local sync](#local-sync) between your own PCs and phones, encrypted and without internet.
 - **Updates on your terms.** Separate switches for internet access and automatic updates, on Windows and Android. Updates are signed.
 
 ### Under the hood
