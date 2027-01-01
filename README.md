@@ -54,17 +54,36 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Far
 
 ### Windows (x64, portable)
 
-1. Download `FarmFelo-v1.0.1-win64-portable.zip`.
+1. Download `FarmFelo-v1.1.0-win64-portable.zip`.
 2. Extract the **whole zip** to a folder you like. Keep `farmfelo.exe`, the DLLs and the `data` folder together.
 3. Run `farmfelo.exe`. No installer or admin rights are needed.
 
 - On first launch, set up your farm profile and local PIN. The PIN is protected with Argon2id.
-- Builds from v1.0.1 check GitHub Releases and can install a new version in one click.
+- Coming from v1.0.1 or older? Update by hand once. From v1.1.0, updates install themselves if you allow it. See [Internet access and updates](#internet-access-and-updates).
 - If Windows SmartScreen shows a warning, choose **More info → Run anyway** only if you trust the download.
 
 ### Android
 
-The Android app lives in the same Flutter project (`farmfelo_app/`). A prebuilt APK is not attached to GitHub Releases yet. Build it with `flutter build apk --release` (signing steps are in [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md)); device and installation notes are in [Docs/ANDROID_INSTALLATION_GUIDE.md](Docs/ANDROID_INSTALLATION_GUIDE.md).
+1. Download `FarmFelo-v1.1.0-android.apk` and open it on your phone. Android asks you to allow the install.
+2. Did you install a copy that you built yourself? It has a different signature, so Android can't replace it. Make a backup in FarmFelo, uninstall the old copy, install this one and restore the backup.
+
+To build it yourself, see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md). Device notes are in [Docs/ANDROID_INSTALLATION_GUIDE.md](Docs/ANDROID_INSTALLATION_GUIDE.md).
+
+---
+
+## Internet access and updates
+
+FarmFelo is private by default. **It makes no connection until you allow it**, and you can turn that off again at any time. Settings has the same three controls on Windows and Android:
+
+| Control | What it does |
+| --- | --- |
+| **Internet access** | Off: FarmFelo never contacts the internet. On: it contacts only GitHub, for updates only. Your data is never sent. |
+| **Update automatically** | Looks for a new version once a day. Windows installs it when you close FarmFelo. Android downloads on Wi-Fi only and installs while you aren't using FarmFelo. |
+| **Check for updates** | Looks now, downloads the new version and shows what changed. |
+
+- Every update must be signed with the project's own key. FarmFelo refuses a file that is unsigned, changed or damaged, and keeps the old version when an install fails.
+- Android has one network permission for everything. It can't be limited to updates, so the **Internet access** switch is enforced by FarmFelo itself. The code is in [`app_updater.dart`](farmfelo_app/lib/core/services/app_updater.dart).
+- On Android, the first update may ask you to allow FarmFelo to install updates.
 
 ---
 
@@ -81,7 +100,7 @@ FarmFelo brings the whole farm into one local app: animals, poultry batches, pet
 - **Offline veterinary knowledge library.** SQLite FTS5 search with Bangla ↔ English ↔ scientific synonym expansion (খুরারোগ ↔ FMD, রানীক্ষেত ↔ Newcastle, ম্যাস্টাইটিস ↔ Mastitis). Starter guides with attribution and trust badges, safe local PDF/TXT/MD import, an in-app PDF viewer and a veterinarian approval queue.
 - **Encrypted backup and safe restore.** Chunked 1 MiB Argon2id + AES-256-GCM `.farmfelo` archives with a manifest and SHA-256 checksums, ZIP-slip protection, Windows ↔ Android re-encryption, Replace All or safe UUIDv7 merge, and automatic pre-restore snapshots.
 - **Security, roles and bilingual design.** Argon2id PIN lock with optional biometrics, seven roles, strict clinical provenance (`vet_authored` vs `owner_reported`), a redacting crash-safe logger, Bangla-first and English UI, and PDF/XLSX/CSV exports.
-- **Stays current.** v1.0.1 adds automatic GitHub Releases update detection and one-click self-update on Windows.
+- **Updates on your terms.** Separate switches for internet access and automatic updates, on Windows and Android. Updates are signed.
 
 ### Under the hood
 
@@ -98,7 +117,7 @@ FarmFelo brings the whole farm into one local app: animals, poultry batches, pet
 
 ## Project status
 
-- **v1.0.1** is the current Windows x64 portable release (auto-update enabled).
+- **v1.1.0** is the current release for Windows x64 (portable) and Android.
 - The GitHub release ships the **Windows build only**. Android packages are built from the same Flutter project (`farmfelo_app/`); see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md).
 - Approved identity: **Concept 06 — Matra Seal (মাত্রা মুদ্রা) / Ink & Harvest (কালি ও ফসল)**, documented in [`Branding/Brand-Guide/`](Branding/Brand-Guide/).
 - Verification scope, engineering notes and the roadmap are in [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md).
