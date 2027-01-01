@@ -168,6 +168,20 @@ class IdentityRepository {
     );
   }
 
+  /// Who used this device last. It stays on the device, because local sync brings the profiles of
+  /// other devices too.
+  String? lastUserId() {
+    final rows = db.select("SELECT value_json FROM app_settings WHERE key = 'last_user_id';");
+    return rows.isEmpty ? null : jsonDecode(rows.first['value_json'] as String) as String?;
+  }
+
+  void rememberUser(String userId) {
+    db.execute(
+      "INSERT OR REPLACE INTO app_settings (key, value_json, updated_at_utc) VALUES ('last_user_id', ?, ?);",
+      <Object?>[jsonEncode(userId), FarmFeloFormatters.nowUtcIso()],
+    );
+  }
+
   Future<void> setUserPin({required String userId, required String pin}) async {
     if (pin.length < 4) {
       throw ArgumentError('PIN must be at least 4 digits/characters.');

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:farmfelo/app/adaptive_shell.dart';
 import 'package:farmfelo/app/app_controller.dart';
 import 'package:farmfelo/core/services/update_widgets.dart';
@@ -9,6 +11,8 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final controller = await FarmFeloAppController.bootstrap();
+  // It goes on by itself where the person left it on.
+  unawaited(controller.localSync.start());
   runApp(FarmFeloRootApp(controller: controller));
 }
 

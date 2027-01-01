@@ -4,6 +4,7 @@ import 'package:farmfelo/app/app_controller.dart';
 import 'package:farmfelo/app/widgets/farmfelo_ui_kit.dart';
 import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/backup_restore_service.dart';
+import 'package:farmfelo/core/local_sync/local_sync_widgets.dart';
 import 'package:farmfelo/core/security/rbac.dart';
 import 'package:farmfelo/core/services/update_widgets.dart';
 import 'package:farmfelo/core/theme/concept06_theme.dart';
@@ -449,6 +450,18 @@ class SettingsScreen extends StatelessWidget {
                 Text(UpdateTexts(bengali: controller.isBangla).title, style: Theme.of(context).textTheme.titleMedium),
                 UpdateSettings(bengali: controller.isBangla),
                 const Divider(height: 24),
+                // The other device gets all data, as with a backup.
+                if (RbacPolicyService.hasPermission(controller.actor, PermissionKeys.backupCreate)) ...<Widget>[
+                  LocalSyncSettings(
+                    controller.localSync,
+                    bengali: controller.isBangla,
+                    extra: s.tr(
+                      'প্রোফাইল ও তাদের পিনও দুই ডিভাইসে থাকবে। ভাষা, থিম ও অডিট লগ প্রতিটি ডিভাইসে আলাদা থাকে।',
+                      'Profiles and their PINs are on both devices too. Language, theme and audit log stay separate.',
+                    ),
+                  ),
+                  const Divider(height: 24),
+                ],
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: <Widget>[
