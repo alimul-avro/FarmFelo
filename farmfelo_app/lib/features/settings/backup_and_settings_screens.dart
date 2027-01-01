@@ -5,6 +5,7 @@ import 'package:farmfelo/app/widgets/farmfelo_ui_kit.dart';
 import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/backup_restore_service.dart';
 import 'package:farmfelo/core/security/rbac.dart';
+import 'package:farmfelo/core/services/update_widgets.dart';
 import 'package:farmfelo/core/theme/concept06_theme.dart';
 import 'package:farmfelo/core/utilities/formatters.dart';
 import 'package:file_picker/file_picker.dart';
@@ -444,6 +445,9 @@ class SettingsScreen extends StatelessWidget {
                     onSelectionChanged: (v) => controller.setThemeMode(v.first),
                   ),
                 ),
+                const Divider(height: 24),
+                Text(UpdateTexts(bengali: controller.isBangla).title, style: Theme.of(context).textTheme.titleMedium),
+                UpdateSettings(bengali: controller.isBangla),
                 const Divider(height: 24),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
