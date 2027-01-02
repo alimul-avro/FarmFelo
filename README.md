@@ -53,13 +53,17 @@ FarmFelo keeps the whole farm in one app, in বাংলা and English. Animal
 <!-- intro:end -->
 
 <!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
-## What's new in v1.0.1
+## What's new in v1.2.0
 
-- Automatic GitHub Releases update detection.
-- One-click Windows self-update (`AutoUpdateGate`).
-- Windows build repackaged as `FarmFelo-v1.0.1-win64-portable.zip`.
+- **Local sync.** Your own PCs and Android phones keep each other up to date over your Wi-Fi or network, encrypted, without internet or an account. It is off until you turn it on in Settings, and you allow each new device on both sides after comparing a 6-digit number.
+- **Stays connected.** Sync can go on in the tray on the PC and behind a quiet notification on the phone. You can turn this off.
+- **Internet access switch.** FarmFelo makes no connection until you allow it. You can turn it off again in Settings at any time, on Windows and Android. It contacts only GitHub, for updates only, and never sends your data.
+- **Update automatically.** If you allow it, FarmFelo looks for a new version once a day and installs it while you aren't using it: when you close it on Windows, and in the background on Android (on Wi-Fi only).
+- **Check for updates.** One button looks now, downloads the new version and shows what changed.
+- **Signed updates.** FarmFelo installs an update only when it is signed with the project's own key, and keeps the old version if anything goes wrong.
+- **Android app.** This is the first release with a ready APK.
 
-[Full release notes](https://github.com/alimul-avro/FarmFelo/releases/tag/v1.0.1)
+[Full release notes](https://github.com/alimul-avro/FarmFelo/releases/tag/v1.2.0)
 
 ## Guided tour
 
