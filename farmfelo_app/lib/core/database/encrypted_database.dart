@@ -229,6 +229,27 @@ class FarmFeloDatabase {
     }
   }
 
+  /// The same for local sync, whose steps are futures. [action] must only wait for futures that
+  /// are complete already. Then no timer or tap runs in between, and a [transaction] that other
+  /// code starts becomes a savepoint inside this one.
+  Future<T> transactionInSteps<T>(Future<T> Function() action) async {
+    if (_savepointDepth != 0) throw StateError('A transaction is open.');
+    raw.execute('BEGIN IMMEDIATE;');
+    _savepointDepth++;
+    try {
+      final result = await action();
+      raw.execute('COMMIT;');
+      return result;
+    } catch (_) {
+      try {
+        raw.execute('ROLLBACK;');
+      } catch (_) {}
+      rethrow;
+    } finally {
+      _savepointDepth--;
+    }
+  }
+
   ResultSet select(String sql, [List<Object?> params = const <Object?>[]]) {
     return raw.select(sql, params);
   }

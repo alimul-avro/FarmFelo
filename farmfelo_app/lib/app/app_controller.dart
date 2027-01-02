@@ -3,9 +3,11 @@ import 'dart:io';
 import 'package:farmfelo/core/app_version.dart';
 import 'package:farmfelo/core/backup/backup_restore_service.dart';
 import 'package:farmfelo/core/database/encrypted_database.dart';
+import 'package:farmfelo/core/database/farmfelo_sync.dart';
 import 'package:farmfelo/core/database/secure_key_vault.dart';
 import 'package:farmfelo/core/database/seed_data.dart';
 import 'package:farmfelo/core/export/bangla_pdf_service.dart';
+import 'package:farmfelo/core/local_sync/local_sync.dart';
 import 'package:farmfelo/core/localization/app_strings.dart';
 import 'package:farmfelo/core/security/rbac.dart';
 import 'package:farmfelo/features/animals/animal_repository.dart';
@@ -62,6 +64,9 @@ class FarmFeloAppController extends ChangeNotifier {
   final KnowledgeRepository knowledgeRepo;
   final BackupRestoreService backupService;
   final PdfBackendPort pdfService;
+
+  /// Off until the person turns it on in the settings.
+  late final LocalSync localSync = farmFeloSync(db, appDataRootDir, onApplied: _onSynced);
 
   UserProfileModel? _currentUser;
   FarmModel? _activeFarm;
@@ -156,7 +161,8 @@ class FarmFeloAppController extends ChangeNotifier {
       final keep = _currentUser == null
           ? null
           : users.where((u) => u.id == _currentUser!.id).firstOrNull;
-      _currentUser = keep ?? users.first;
+      final lastId = identityRepo.lastUserId();
+      _currentUser = keep ?? users.where((u) => u.id == lastId).firstOrNull ?? users.first;
 
       final prefs = identityRepo.getPreferences(_currentUser!.id);
       _localeCode = prefs.locale;
@@ -185,6 +191,14 @@ class FarmFeloAppController extends ChangeNotifier {
     }
     _revision++;
     notifyListeners();
+  }
+
+  /// Rows from another device arrived.
+  void _onSynced() {
+    final before = _currentUser?.id;
+    reloadAll();
+    // That device can have removed this profile. Nobody gets into another one without its PIN.
+    if (before != null && _currentUser?.id != before && _currentUser?.hasPin == true) lockApp();
   }
 
   void bumpData() {
@@ -274,6 +288,7 @@ class FarmFeloAppController extends ChangeNotifier {
       themeMode: 'light',
     );
     _currentUser = user;
+    identityRepo.rememberUser(user.id);
     _localeCode = locale;
     _isLocked = false;
 
@@ -305,6 +320,7 @@ class FarmFeloAppController extends ChangeNotifier {
     final target = users.where((u) => u.id == userId).firstOrNull;
     if (target == null) return;
     _currentUser = target;
+    identityRepo.rememberUser(target.id);
     _isLocked = target.hasPin;
     _revision++;
     notifyListeners();
@@ -335,6 +351,7 @@ class FarmFeloAppController extends ChangeNotifier {
 
   @override
   void dispose() {
+    localSync.dispose();
     pdfService.dispose();
     db.close();
     super.dispose();
