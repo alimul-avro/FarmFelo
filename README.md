@@ -7,17 +7,17 @@
 
 <p align="center">
   <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?style=flat-square&label=version&color=2f6b48" alt="Latest version"></a>
-  <img src="https://img.shields.io/badge/Windows-15211b?style=flat-square" alt="Windows">
-  <img src="https://img.shields.io/badge/Android-15211b?style=flat-square" alt="Android">
-  <img src="https://img.shields.io/badge/Flutter-15211b?style=flat-square" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-15211b?style=flat-square" alt="Dart">
-  <img src="https://img.shields.io/badge/SQLite-15211b?style=flat-square" alt="SQLite">
+  <img src="https://img.shields.io/badge/Windows-57606a?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/Android-57606a?style=flat-square" alt="Android">
+  <img src="https://img.shields.io/badge/Flutter-57606a?style=flat-square" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-57606a?style=flat-square" alt="Dart">
+  <img src="https://img.shields.io/badge/SQLite-57606a?style=flat-square" alt="SQLite">
 </p>
 
 <p align="center">
   <a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://img.shields.io/badge/Take%20the%20tour-2f6b48?style=for-the-badge" alt="Take the tour"></a>
-  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-15211b?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows"></a>
-  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-15211b?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2f6b48?style=for-the-badge" alt="Download for Windows"></a>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-2f6b48?style=for-the-badge" alt="Download for Android"></a>
 </p>
 
 <p align="center"><sub><b>34 / 34</b> tests passing &nbsp;·&nbsp; <b>7</b> user roles &nbsp;·&nbsp; <b>AES-256</b> encryption &nbsp;·&nbsp; <b>2</b> languages</sub></p>
