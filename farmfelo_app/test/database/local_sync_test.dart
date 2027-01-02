@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:farmfelo/app/app_controller.dart';
 import 'package:farmfelo/core/database/farmfelo_sync.dart';
@@ -52,13 +53,27 @@ Future<void> _until(bool Function() ok) async {
   }
 }
 
+/// Free for TCP and UDP. Windows keeps whole ranges of ports for itself, for each of the two apart.
+Future<int> _freePort() async {
+  for (var wanted = 0;; wanted = 20000 + Random().nextInt(20000)) {
+    var port = wanted;
+    try {
+      final tcp = await ServerSocket.bind('127.0.0.1', wanted);
+      port = tcp.port;
+      await tcp.close();
+      (await RawDatagramSocket.bind('127.0.0.1', port, reuseAddress: false)).close();
+      return port;
+    } on SocketException catch (e) {
+      debugPrint('Port $port is not free: ${e.osError}');
+    }
+  }
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   late _Device pc, phone;
   setUp(() async {
-    final s = await ServerSocket.bind('127.0.0.1', 0);
-    final port = s.port;
-    await s.close();
+    final port = await _freePort();
     pc = _Device(false, port);
     phone = _Device(true, port);
     await pc.open();
@@ -202,6 +217,19 @@ void main() {
       expect(d.app.db.select("SELECT code FROM farm_sheds WHERE code LIKE 'NEW%' ORDER BY 1").map((r) => r['code']), <String>['NEW', 'NEW-2']);
     }
     consistent();
+  });
+
+  test('a phone stays connected in the background and tells what arrived', () async {
+    await sample(pc, 'Owner');
+    await connect();
+    await Future<void>.delayed(const Duration(seconds: 2));
+    phone.sync.news.value = null;
+    phone.sync.didChangeAppLifecycleState(AppLifecycleState.paused);
+    final c = pc.app;
+    c.farmRepo.createShed(actor: c.actor, farmId: c.activeFarm!.id, code: 'NEW', nameBn: 'Shed', shedKind: 'mixed', capacity: 5);
+    await _until(() => phone.sync.news.value != null);
+    expect(phone.sync.news.value!.from, pc.sync.deviceName);
+    expect(phone.one("SELECT COUNT(*) FROM farm_sheds WHERE code = 'NEW'"), 1);
   });
 
   testWidgets('the section fits a narrow phone', (WidgetTester t) async {

@@ -54,17 +54,17 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Far
 
 ### Windows (x64, portable)
 
-1. Download `FarmFelo-v1.1.0-win64-portable.zip`.
+1. Download `FarmFelo-v1.2.0-win64-portable.zip`.
 2. Extract the **whole zip** to a folder you like. Keep `farmfelo.exe`, the DLLs and the `data` folder together.
 3. Run `farmfelo.exe`. No installer or admin rights are needed.
 
 - On first launch, set up your farm profile and local PIN. The PIN is protected with Argon2id.
-- Coming from v1.0.1 or older? Update by hand once. From v1.1.0, updates install themselves if you allow it. See [Internet access and updates](#internet-access-and-updates).
+- Coming from v1.0.1 or older? Update by hand once. From v1.2.0, updates install themselves if you allow it. See [Internet access and updates](#internet-access-and-updates).
 - If Windows SmartScreen shows a warning, choose **More info → Run anyway** only if you trust the download.
 
 ### Android
 
-1. Download `FarmFelo-v1.1.0-android.apk` and open it on your phone. Android asks you to allow the install.
+1. Download `FarmFelo-v1.2.0-android.apk` and open it on your phone. Android asks you to allow the install.
 2. Did you install a copy that was built on the owner's PC? This one replaces it and keeps your data. Make a backup in FarmFelo first anyway.
 
 To build it yourself, see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md). Device notes are in [Docs/ANDROID_INSTALLATION_GUIDE.md](Docs/ANDROID_INSTALLATION_GUIDE.md).
@@ -96,6 +96,7 @@ Use FarmFelo on more than one device and keep them equal over your own Wi-Fi or 
 - **Shared:** farms, animals, poultry batches, daily work, veterinary records, stock, sales, purchases, the cashbook, imported references and user profiles.
 - **Stays on each device:** language, theme, backups, the audit log and who uses the device.
 - **Encrypted.** Every connection is encrypted with XChaCha20-Poly1305 and keys of its own. Only devices that you allowed can connect, and only from private network addresses. While the switch is off, no port is open and nothing is sent.
+- **Stays connected.** FarmFelo can keep syncing in the background: in the tray on the PC, with a quiet notification on the phone. A small notice shows when changes arrive. With a PIN, it is asked again when you open the window.
 - **Works after a break.** Each device keeps working alone and catches up when they meet again. If both changed the same entry, the newer change counts.
 - At least one of the devices must be a Windows PC, because phones don't wait for connections. Use the same version of FarmFelo on all of them.
 - **Sync is not a backup.** What you delete on one device is deleted on the others too.
@@ -137,7 +138,7 @@ FarmFelo brings the whole farm into one local app: animals, poultry batches, pet
 
 ## Project status
 
-- **v1.1.0** is the current release for Windows x64 (portable) and Android.
+- **v1.2.0** is the current release for Windows x64 (portable) and Android.
 - The GitHub release ships the **Windows build only**. Android packages are built from the same Flutter project (`farmfelo_app/`); see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md).
 - Approved identity: **Concept 06 — Matra Seal (মাত্রা মুদ্রা) / Ink & Harvest (কালি ও ফসল)**, documented in [`Branding/Brand-Guide/`](Branding/Brand-Guide/).
 - Verification scope, engineering notes and the roadmap are in [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md).
