@@ -17,20 +17,40 @@
   <img src="https://img.shields.io/badge/Windows-x64%20portable-2F5D3A?style=flat-square&logo=windows11&logoColor=white" alt="Windows x64 portable">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Built with Flutter">
   <img src="https://img.shields.io/badge/SQLite-Encrypted%20local%20database-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Encrypted local SQLite database">
-  <img src="https://img.shields.io/badge/Tests-16%2F16%20passing-1F7A3D?style=flat-square" alt="16 of 16 tests passing">
+  <img src="https://img.shields.io/badge/Tests-34%2F34%20passing-1F7A3D?style=flat-square" alt="34 of 34 tests passing">
   <img src="https://img.shields.io/badge/Bangla%20%2B%20English-bilingual-B4532A?style=flat-square" alt="Bangla and English">
 </p>
 
 <p align="center">
   <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2F5D3A?style=for-the-badge&logo=windows11&logoColor=white" alt="Download FarmFelo for Windows"></a>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-B4532A?style=for-the-badge&logo=android&logoColor=white" alt="Download FarmFelo for Android"></a>
   <a href="#documentation"><img src="https://img.shields.io/badge/Docs-Guides%20%26%20reports-1F2937?style=for-the-badge&logo=readthedocs&logoColor=white" alt="FarmFelo documentation"></a>
 </p>
 
 <p align="center">
-  <sub>Windows x64 portable zip on GitHub Releases &nbsp;·&nbsp; Android from the same Flutter project &nbsp;·&nbsp; Argon2id PIN &nbsp;·&nbsp; 16/16 tests passing &nbsp;·&nbsp; বাংলা ও English</sub>
+  <sub>Windows portable zip and signed Android APK &nbsp;·&nbsp; Argon2id PIN &nbsp;·&nbsp; 34/34 tests passing &nbsp;·&nbsp; বাংলা ও English</sub>
 </p>
 
 ---
+
+<!-- intro:start -->
+## Meet FarmFelo
+
+FarmFelo keeps the whole farm in one app, in বাংলা and English. Animals, birds, milk, feed, medicine and money are in one encrypted database on your own device.
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>Every animal, one profile</strong><br />Cattle, buffalo, goats, sheep and pets, with weight, milk, vaccines and history.</td>
+<td width="33%" valign="top"><strong>Poultry by the batch</strong><br />Growth, deaths, feed and the profit of each batch are worked out for you.</td>
+<td width="33%" valign="top"><strong>Health comes first</strong><br />Due vaccines, low feed, expiring medicine and medicine withdrawal alerts.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><strong>Clear farm accounts</strong><br />Income and expenses in cash, bKash, Nagad, Rocket and bank.</td>
+<td width="33%" valign="top"><strong>In step on every device</strong><br />Encrypted sync between your own PCs and phones over your own Wi-Fi. No account, no server. Off until you turn it on.</td>
+<td width="33%" valign="top"><strong>Private, and up to date</strong><br />Encrypted storage and a PIN. Online only if you allow it, and then only for signed updates.</td>
+</tr>
+</table>
+<!-- intro:end -->
 
 <!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
 ## What's new in v1.0.1
@@ -199,15 +219,15 @@ FarmFelo brings the whole farm into one local app: animals, poultry batches, pet
 | Migrations | `v1 → v2` engine with pre-migration `VACUUM INTO` snapshots, integrity checks and a SHA-256 migration ledger |
 | Backups | `.farmfelo` archives: chunked Argon2id + AES-256-GCM, manifest, SHA-256 checksums, safe merge |
 | Exports | PDF, XLSX and CSV reports |
-| Verification | 16/16 automated tests and the synthetic benchmark pass; see [Docs/TESTING_GUIDE.md](Docs/TESTING_GUIDE.md) |
-| Platforms | Windows x64 portable release; Android from the same Flutter project (`farmfelo_app/`) |
+| Verification | 34/34 automated tests and the synthetic benchmark pass; see [Docs/TESTING_GUIDE.md](Docs/TESTING_GUIDE.md) |
+| Platforms | Windows x64 portable zip and signed Android APK, from one Flutter project (`farmfelo_app/`) |
 
 ---
 
 ## Project status
 
 - **v1.2.0** is the current release for Windows x64 (portable) and Android.
-- The GitHub release ships the **Windows build only**. Android packages are built from the same Flutter project (`farmfelo_app/`); see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md).
+- The GitHub release has the Windows zip and the signed Android APK. To build them yourself, see [Docs/BUILD_GUIDE.md](Docs/BUILD_GUIDE.md).
 - Approved identity: **Concept 06 — Matra Seal (মাত্রা মুদ্রা) / Ink & Harvest (কালি ও ফসল)**, documented in [`Branding/Brand-Guide/`](Branding/Brand-Guide/).
 - Verification scope, engineering notes and the roadmap are in [Docs/KNOWN_LIMITATIONS.md](Docs/KNOWN_LIMITATIONS.md).
 
