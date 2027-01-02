@@ -32,6 +32,74 @@
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## What's new in v1.0.1
+
+- Automatic GitHub Releases update detection.
+- One-click Windows self-update (`AutoUpdateGate`).
+- Windows build repackaged as `FarmFelo-v1.0.1-win64-portable.zip`.
+
+[Full release notes](https://github.com/alimul-avro/FarmFelo/releases/tag/v1.0.1)
+
+## Guided tour
+
+Care for every animal. Clear accounts for the whole farm. **[Take the interactive tour](https://alimul-avro.github.io/projects/farmfelo/)**
+
+*Pictures: design preview.*
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-1-s.webp" width="100%" alt="FarmFelo: The farm at a glance" /></a>
+<p><strong>The farm at a glance.</strong> Animals, birds, alerts, income and today’s tasks on one screen.<br />
+<strong>Health alerts first.</strong> Due vaccines, low feed and medicine that will expire soon are shown before anything else.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-2-s.webp" width="100%" alt="FarmFelo: Choose your language" /></a>
+<p><strong>Choose your language.</strong> The first question is বাংলা or English, and you can change it later.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-3-s.webp" width="100%" alt="FarmFelo: One profile for each animal" /></a>
+<p><strong>One profile for each animal.</strong> Weight, milk, vaccines and history open beside the list.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-4-s.webp" width="100%" alt="FarmFelo: Poultry by the batch" /></a>
+<p><strong>Poultry by the batch.</strong> Growth, deaths, feed and the profit of each batch are worked out for you.</p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>See the other 4 steps</b></summary>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-5-s.webp" width="100%" alt="FarmFelo: A real vet desk" /></a>
+<p><strong>A real vet desk.</strong> Clinical notes follow the standard S-O-A-P steps. The app never makes a diagnosis itself.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-6-s.webp" width="100%" alt="FarmFelo: A vet library that works offline" /></a>
+<p><strong>A vet library that works offline.</strong> Search disease guides in Bangla, English or scientific names.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-7-s.webp" width="100%" alt="FarmFelo: Exact accounts" /></a>
+<p><strong>Exact accounts.</strong> Income, costs and profit, counted in whole poisha so totals never drift.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-8-s.webp" width="100%" alt="FarmFelo: Easy on the eyes at night" /></a>
+<p><strong>Easy on the eyes at night.</strong> The same dashboard in the dark theme.</p>
+</td>
+</tr>
+</table>
+
+</details>
+<!-- tour:end -->
+
 ## Preview — approved design previews
 
 > These images come from the approved design set in [`Design/Screenshots/`](Design/Screenshots/) (desktop 1440×900, Android 390×844, module views). They show the approved interface design and are not screenshots of the packaged Windows build.
