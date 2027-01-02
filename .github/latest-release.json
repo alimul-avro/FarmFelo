@@ -1,0 +1,16 @@
+{
+ "tag": "v1.0.1",
+ "day": "2026-12-14T10:05:09Z",
+ "notes": [
+  "Automatic GitHub Releases update detection.",
+  "One-click Windows self-update (AutoUpdateGate).",
+  "Windows build repackaged as FarmFelo-v1.0.1-win64-portable.zip."
+ ],
+ "files": [
+  {
+   "name": "FarmFelo-v1.0.1-win64-portable.zip",
+   "url": "https://github.com/alimul-avro/FarmFelo/releases/download/v1.0.1/FarmFelo-v1.0.1-win64-portable.zip",
+   "size": 21057233
+  }
+ ]
+}
