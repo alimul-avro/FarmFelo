@@ -1,0 +1,16 @@
+{
+  "description": "Farm, livestock and poultry records for Windows and Android, with vaccines, a vet desk and a cashbook. Encrypted, and in step on your own devices over Wi-Fi.",
+  "tagline": "Care for every animal. Clear accounts for the whole farm.",
+  "tags": [
+    "Flutter",
+    "Dart",
+    "SQLite"
+  ],
+  "logo": "Branding/Concepts/Concept-06/app-icons/app-icon-96.png",
+  "colors": [
+    "#2f6b48",
+    "#15211b"
+  ],
+  "pc": ".github/website/pc.webp",
+  "phone": ".github/website/phone.webp"
+}
