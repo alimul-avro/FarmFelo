@@ -1,39 +1,29 @@
+<!-- header:start (made from .github/website/card.json, so edit it there) -->
+<p align="center"><a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/banner.png" width="100%" alt="FarmFelo: Care for every animal. Clear accounts for the whole farm."></a></p>
+
+<h1 align="center"><img src="Branding/Concepts/Concept-06/app-icons/app-icon-96.png" height="44" align="top" alt=""> FarmFelo</h1>
+
+<p align="center"><strong>Care for every animal. Clear accounts for the whole farm.</strong><br>Farm, livestock and poultry records for Windows and Android, with vaccines, a vet desk and a cashbook. Encrypted, and in step on your own devices over Wi-Fi.</p>
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-dark-1024w.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-light-1024w.png">
-    <img src="https://raw.githubusercontent.com/alimul-avro/FarmFelo/main/Branding/Concepts/Concept-06/png/bilingual-horizontal-light-1024w.png" width="440" alt="ফার্মফেলো · FarmFelo">
-  </picture>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?style=flat-square&label=version&color=2f6b48" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-15211b?style=flat-square" alt="Windows">
+  <img src="https://img.shields.io/badge/Android-15211b?style=flat-square" alt="Android">
+  <img src="https://img.shields.io/badge/Flutter-15211b?style=flat-square" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-15211b?style=flat-square" alt="Dart">
+  <img src="https://img.shields.io/badge/SQLite-15211b?style=flat-square" alt="SQLite">
 </p>
 
 <p align="center">
-  <strong>প্রতিটি প্রাণীর যত্ন, পুরো খামারের স্পষ্ট হিসাব।</strong><br>
-  <strong>Care for every animal. Clarity for every farm.</strong><br>
-  Offline-first farm, livestock and poultry management for <strong>Windows</strong> and <strong>Android</strong> — encrypted SQLite, Bangla &amp; English.
+  <a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://img.shields.io/badge/Take%20the%20tour-2f6b48?style=for-the-badge" alt="Take the tour"></a>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-15211b?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows"></a>
+  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-15211b?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/github/v/release/alimul-avro/FarmFelo?style=flat-square&label=latest%20release&color=2F5D3A" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/Windows-x64%20portable-2F5D3A?style=flat-square&logo=windows11&logoColor=white" alt="Windows x64 portable">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Built with Flutter">
-  <img src="https://img.shields.io/badge/SQLite-Encrypted%20local%20database-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="Encrypted local SQLite database">
-  <img src="https://img.shields.io/badge/Tests-34%2F34%20passing-1F7A3D?style=flat-square" alt="34 of 34 tests passing">
-  <img src="https://img.shields.io/badge/Bangla%20%2B%20English-bilingual-B4532A?style=flat-square" alt="Bangla and English">
-</p>
+<p align="center"><sub><b>34 / 34</b> tests passing &nbsp;·&nbsp; <b>7</b> user roles &nbsp;·&nbsp; <b>AES-256</b> encryption &nbsp;·&nbsp; <b>2</b> languages</sub></p>
+<!-- header:end -->
 
-<p align="center">
-  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows-2F5D3A?style=for-the-badge&logo=windows11&logoColor=white" alt="Download FarmFelo for Windows"></a>
-  <a href="https://github.com/alimul-avro/FarmFelo/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Android-B4532A?style=for-the-badge&logo=android&logoColor=white" alt="Download FarmFelo for Android"></a>
-  <a href="#documentation"><img src="https://img.shields.io/badge/Docs-Guides%20%26%20reports-1F2937?style=for-the-badge&logo=readthedocs&logoColor=white" alt="FarmFelo documentation"></a>
-</p>
-
-<p align="center">
-  <sub>Windows portable zip and signed Android APK &nbsp;·&nbsp; Argon2id PIN &nbsp;·&nbsp; 34/34 tests passing &nbsp;·&nbsp; বাংলা ও English</sub>
-</p>
-
----
-
-<!-- intro:start -->
+<!-- tour:start (made from .github/website/tour.json and the release notes, so edit it there) -->
 ## Meet FarmFelo
 
 FarmFelo keeps the whole farm in one app, in বাংলা and English. Animals, birds, milk, feed, medicine and money are in one encrypted database on your own device.
@@ -50,9 +40,7 @@ FarmFelo keeps the whole farm in one app, in বাংলা and English. Animal
 <td width="33%" valign="top"><strong>Private, and up to date</strong><br />Encrypted storage and a PIN. Online only if you allow it, and then only for signed updates.</td>
 </tr>
 </table>
-<!-- intro:end -->
 
-<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
 ## What's new in v1.2.0
 
 - **Local sync.** Your own PCs and Android phones keep each other up to date over your Wi-Fi or network, encrypted, without internet or an account. It is off until you turn it on in Settings, and you allow each new device on both sides after comparing a 6-digit number.
@@ -67,78 +55,69 @@ FarmFelo keeps the whole farm in one app, in বাংলা and English. Animal
 
 ## Guided tour
 
-Care for every animal. Clear accounts for the whole farm. **[Take the interactive tour](https://alimul-avro.github.io/projects/farmfelo/)**
+**[Take the interactive tour](https://alimul-avro.github.io/projects/farmfelo/)**, or see the steps here.
 
-*Pictures: design preview.*
+*Pictures: app screens with sample data.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-1-s.webp" width="100%" alt="FarmFelo: The farm at a glance" /></a>
-<p><strong>The farm at a glance.</strong> Animals, birds, alerts, income and today’s tasks on one screen.<br />
-<strong>Health alerts first.</strong> Due vaccines, low feed and medicine that will expire soon are shown before anything else.</p>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/1.webp" width="100%" alt="FarmFelo: The farm at a glance" /></a>
+<p><strong>The farm at a glance.</strong> Animals, birds, milk, profit and today’s tasks on one screen.<br />
+<strong>Health alerts first.</strong> While an animal is on medicine, a warning says that its milk must not be sold yet.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-2-s.webp" width="100%" alt="FarmFelo: Choose your language" /></a>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/2.webp" width="100%" alt="FarmFelo: Choose your language" /></a>
 <p><strong>Choose your language.</strong> The first question is বাংলা or English, and you can change it later.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-3-s.webp" width="100%" alt="FarmFelo: One profile for each animal" /></a>
-<p><strong>One profile for each animal.</strong> Weight, milk, vaccines and history open beside the list.</p>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/3.webp" width="100%" alt="FarmFelo: A card for every animal" /></a>
+<p><strong>A card for every animal.</strong> Tag, name, breed, shed and weight, with a warning on animals under treatment.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-4-s.webp" width="100%" alt="FarmFelo: Poultry by the batch" /></a>
-<p><strong>Poultry by the batch.</strong> Growth, deaths, feed and the profit of each batch are worked out for you.</p>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/4.webp" width="100%" alt="FarmFelo: Poultry by the batch" /></a>
+<p><strong>Poultry by the batch.</strong> Live birds, deaths, feed and feed conversion are worked out for each batch.</p>
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>See the other 4 steps</b></summary>
+<summary><b>See the other 5 steps</b></summary>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-5-s.webp" width="100%" alt="FarmFelo: A real vet desk" /></a>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/5.webp" width="100%" alt="FarmFelo: A real vet desk" /></a>
 <p><strong>A real vet desk.</strong> Clinical notes follow the standard S-O-A-P steps. The app never makes a diagnosis itself.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-6-s.webp" width="100%" alt="FarmFelo: A vet library that works offline" /></a>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/6.webp" width="100%" alt="FarmFelo: A vet library that works offline" /></a>
 <p><strong>A vet library that works offline.</strong> Search disease guides in Bangla, English or scientific names.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-7-s.webp" width="100%" alt="FarmFelo: Exact accounts" /></a>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/7.webp" width="100%" alt="FarmFelo: Exact accounts" /></a>
 <p><strong>Exact accounts.</strong> Income, costs and profit, counted in whole poisha so totals never drift.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src="https://alimul-avro.github.io/home/img/tour/farmfelo-8-s.webp" width="100%" alt="FarmFelo: Easy on the eyes at night" /></a>
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/8.webp" width="100%" alt="FarmFelo: Easy on the eyes at night" /></a>
 <p><strong>Easy on the eyes at night.</strong> The same dashboard in the dark theme.</p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/farmfelo/"><img src=".github/website/tour/9.webp" width="100%" alt="FarmFelo: The same app on a phone" /></a>
+<p><strong>The same app on a phone.</strong> The dashboard and the animals on Android.</p>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
 </details>
 <!-- tour:end -->
-
-## Preview — approved design previews
-
-> These images come from the approved design set in [`Design/Screenshots/`](Design/Screenshots/) (desktop 1440×900, Android 390×844, module views). They show the approved interface design and are not screenshots of the packaged Windows build.
-
-| Desktop — English, Light | Desktop — English, Dark |
-| :---: | :---: |
-| ![FarmFelo desktop dashboard, English light theme](Design/Screenshots/Desktop/03-dashboard-en-light.png) | ![FarmFelo desktop dashboard, English dark theme](Design/Screenshots/Desktop/04-dashboard-en-dark.png) |
-| **Veterinary Desk — SOAP record** | **Offline Knowledge Library** |
-| ![FarmFelo Veterinary Desk with a SOAP clinical record](Design/Screenshots/Modules/07-vet-desk-soap-drawer.png) | ![FarmFelo offline veterinary knowledge library](Design/Screenshots/Modules/08-knowledge-library-offline.png) |
-| **Android — English, Light** | **Android — বাংলা, Dark** |
-| ![FarmFelo Android dashboard in English](Design/Screenshots/Android/03-dashboard-en-light-390x844.png) | ![FarmFelo Android dashboard in Bangla, dark theme](Design/Screenshots/Android/02-dashboard-bn-dark-390x844.png) |
-
-More approved previews are in [`Design/Screenshots/`](Design/Screenshots/) — Desktop, Android, Modules, Responsive and Themes.
-
----
 
 ## Download & install
 

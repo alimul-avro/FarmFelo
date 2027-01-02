@@ -1,0 +1,118 @@
+{
+ "title": "Farm and Livestock Management App",
+ "kind": "App screens with sample data",
+ "app": "BusinessApplication",
+ "os": "Windows, Android",
+ "meet": {
+  "text": "FarmFelo keeps the whole farm in one app, in বাংলা and English. Animals, birds, milk, feed, medicine and money are in one encrypted database on your own device.",
+  "points": [
+   ["Every animal, one profile", "Cattle, buffalo, goats, sheep and pets, with weight, milk, vaccines and history."],
+   ["Poultry by the batch", "Growth, deaths, feed and the profit of each batch are worked out for you."],
+   ["Health comes first", "Due vaccines, low feed, expiring medicine and medicine withdrawal alerts."],
+   ["Clear farm accounts", "Income and expenses in cash, bKash, Nagad, Rocket and bank."],
+   ["In step on every device", "Encrypted sync between your own PCs and phones over your own Wi-Fi. No account, no server. Off until you turn it on."],
+   ["Private, and up to date", "Encrypted storage and a PIN. Online only if you allow it, and then only for signed updates."]
+  ]
+ },
+ "problem": "Farm records are spread across paper, memory and phone photos, and most software is only in English.",
+ "answer": "FarmFelo is Bangla-first. It keeps animals, poultry batches, medicine, sales and the cashbook together, encrypted on your device.",
+ "steps": [
+  {
+   "image": "tour/1.webp",
+   "focus": [50, 50, 1],
+   "title": "The farm at a glance",
+   "text": "Animals, birds, milk, profit and today’s tasks on one screen."
+  },
+  {
+   "image": "tour/1.webp",
+   "focus": [60, 20, 1.6],
+   "title": "Health alerts first",
+   "text": "While an animal is on medicine, a warning says that its milk must not be sold yet."
+  },
+  {
+   "image": "tour/2.webp",
+   "focus": [50, 42, 1.7],
+   "title": "Choose your language",
+   "text": "The first question is বাংলা or English, and you can change it later."
+  },
+  {
+   "image": "tour/3.webp",
+   "focus": [70, 18, 1.5],
+   "title": "A card for every animal",
+   "text": "Tag, name, breed, shed and weight, with a warning on animals under treatment."
+  },
+  {
+   "image": "tour/4.webp",
+   "focus": [35, 18, 1.7],
+   "title": "Poultry by the batch",
+   "text": "Live birds, deaths, feed and feed conversion are worked out for each batch."
+  },
+  {
+   "image": "tour/5.webp",
+   "focus": [60, 25, 1.4],
+   "title": "A real vet desk",
+   "text": "Clinical notes follow the standard S-O-A-P steps. The app never makes a diagnosis itself."
+  },
+  {
+   "image": "tour/6.webp",
+   "focus": [55, 45, 1.4],
+   "title": "A vet library that works offline",
+   "text": "Search disease guides in Bangla, English or scientific names."
+  },
+  {
+   "image": "tour/7.webp",
+   "focus": [55, 45, 1.3],
+   "title": "Exact accounts",
+   "text": "Income, costs and profit, counted in whole poisha so totals never drift."
+  },
+  {
+   "image": "tour/8.webp",
+   "focus": [50, 50, 1],
+   "title": "Easy on the eyes at night",
+   "text": "The same dashboard in the dark theme."
+  },
+  {
+   "image": "tour/9.webp",
+   "focus": [50, 50, 1],
+   "title": "The same app on a phone",
+   "text": "The dashboard and the animals on Android."
+  }
+ ],
+ "features": [
+  "Cattle, buffalo, goats, sheep, poultry batches and pets",
+  "Milk, feed, vaccination and breeding logs",
+  "Medicine withdrawal alerts",
+  "bKash, Nagad, Rocket, bank and cash payments",
+  "Encrypted backups that move between Windows and Android",
+  "Seven roles for the people on the farm",
+  "Encrypted sync between your own PCs and phones over your Wi-Fi, if you turn it on",
+  "Internet on or off with one switch, and signed updates that install by themselves if you allow it"
+ ],
+ "flow": [
+  "Animal or batch",
+  "Daily log",
+  "Vet care",
+  "Sale",
+  "Cashbook"
+ ],
+ "facts": [
+  ["34 / 34", "tests passing"],
+  ["7", "user roles"],
+  ["AES-256", "encryption"],
+  ["2", "languages"]
+ ],
+ "stack": [
+  "Flutter",
+  "Dart",
+  "SQLite",
+  "Argon2id"
+ ],
+ "install": [
+  "Download the Windows zip or the Android APK from GitHub Releases.",
+  "On Windows, extract the whole zip to a folder you like, for example on your D drive.",
+  "Run farmfelo.exe. No installer or administrator rights are needed.",
+  "On Android, open the APK and allow the install if Android asks.",
+  "If Windows SmartScreen shows a warning, choose More info, then Run anyway, only if you trust the download."
+ ],
+ "limits": "Versions before 1.2.0 need one last update by hand. The Windows build is not code-signed yet."
+}
